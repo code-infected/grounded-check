@@ -1,0 +1,1 @@
+Refunds go to the original payment method plus a store credit bonus.
